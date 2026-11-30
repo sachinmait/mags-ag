@@ -1,0 +1,176 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import academicsData from '../data/academics.json';
+import { withBase } from '../lib/url';
+---
+
+<BaseLayout
+  title="Academics, Scholarships & Counselling"
+  description="Explore the CBSE curriculum, Merit & Merit-cum-Means Scholarships, five-dimension student counselling, and performing arts at Maharaja Agrasen Global School."
+>
+  <header class="inner-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={withBase('/')}>Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Academics &amp; Support</span>
+      </nav>
+      <div class="inner-hero-grid">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.85rem;">CBSE CURRICULUM &amp; MENTORSHIP</span>
+          <h1 class="display-xl">Beyond the <em>textbook.</em></h1>
+        </div>
+        <p class="lead">{academicsData.overview.lead}</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Learning Stages Progression -->
+  <section class="section section--ivory" aria-labelledby="stages-heading">
+    <div class="container">
+      <div style="max-width: 720px; margin-bottom: 3rem;" data-reveal>
+        <span class="eyebrow" style="margin-bottom: 0.75rem;">LEARNING JOURNEY</span>
+        <h2 id="stages-heading" class="display-lg" style="color: var(--ink-dark); margin-bottom: 0.9rem;">
+          Conceptual clarity at <em>every stage.</em>
+        </h2>
+        <p class="lead">{academicsData.overview.body}</p>
+      </div>
+
+      <div class="stages-list">
+        {academicsData.stages.map((stage) => (
+          <article class="stage-row" data-reveal>
+            <div class="stage-num">{stage.code}</div>
+            <div class="stage-text">
+              <span class="eyebrow" style="margin-bottom: 0.45rem;">{stage.grades}</span>
+              <h3 class="display-md" style="color: var(--ink-dark); margin-bottom: 0.6rem;">{stage.name}</h3>
+              <p style="font-size: 0.98rem; line-height: 1.72; color: var(--ink-muted); max-width: 56ch;">
+                {stage.description}
+              </p>
+            </div>
+            <div class="stage-img">
+              <img src={withBase(stage.image)} alt={`${stage.name} at MAGS`} loading="lazy" />
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Five-Dimension Counselling -->
+  <section class="section section--burgundy" aria-labelledby="counselling-heading">
+    <div class="container">
+      <div style="max-width: 720px; margin-bottom: 2.75rem;" data-reveal>
+        <span class="eyebrow" style="margin-bottom: 0.75rem;">STUDENT WELLBEING</span>
+        <h2 id="counselling-heading" class="display-lg">
+          {academicsData.counselling.title}
+        </h2>
+        <p class="lead" style="margin-top: 0.85rem;">{academicsData.counselling.intro}</p>
+      </div>
+
+      <div class="dimensions-strip">
+        {academicsData.counselling.dimensions.map((d) => (
+          <div class="dimension-cell" data-reveal>
+            <span class="dimension-num">{d.num}</span>
+            <h3 class="display-sm" style="color: var(--warm-ivory); margin-bottom: 0.4rem;">{d.name}</h3>
+            <p style="font-size: 0.9rem; line-height: 1.65; color: var(--text-light-muted);">{d.detail}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Scholarships & Performing Arts -->
+  <section class="section section--ivory-soft">
+    <div class="container">
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 2.5rem 3.5rem; align-items: start;">
+        <div data-reveal>
+          <span class="eyebrow" style="margin-bottom: 0.75rem;">RECOGNISING MERIT</span>
+          <h2 class="display-md" style="color: var(--ink-dark); margin-bottom: 0.85rem;">
+            {academicsData.scholarships.title}
+          </h2>
+          <p style="color: var(--ink-muted); margin-bottom: 1.5rem;">{academicsData.scholarships.intro}</p>
+          <div style="display:flex; flex-direction:column; gap: 1rem;">
+            {academicsData.scholarships.types.map((s) => (
+              <div style="padding: 1.25rem 1.4rem; border-radius: var(--radius-md); background:#fff; border:1px solid var(--warm-ivory-border);">
+                <h3 class="display-sm" style="color: var(--burgundy); margin-bottom: 0.35rem;">{s.title}</h3>
+                <p style="font-size: 0.94rem; color: var(--ink-muted); line-height: 1.65;">{s.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div data-reveal>
+          <span class="eyebrow" style="margin-bottom: 0.75rem;">STUDENT ACTIVITIES</span>
+          <h2 class="display-md" style="color: var(--ink-dark); margin-bottom: 0.85rem;">
+            {academicsData.activities.title}
+          </h2>
+          <p style="color: var(--ink-muted); line-height: 1.72; margin-bottom: 1.35rem;">
+            {academicsData.activities.description}
+          </p>
+          <img
+            src={withBase(academicsData.activities.image)}
+            alt="Students performing in a cultural assembly at MAGS"
+            loading="lazy"
+            style="width:100%; aspect-ratio: 16 / 10; object-fit:cover; border-radius: var(--radius-md); border: 1px solid var(--warm-ivory-border); margin-bottom: 1.25rem;"
+          />
+          <a href={withBase('/galleries/')} class="editorial-link" style="color: var(--burgundy);">
+            Explore Cultural &amp; School Galleries ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .stages-list {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--warm-ivory-border);
+  }
+  .stage-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding-block: 2.25rem;
+    border-bottom: 1px solid var(--warm-ivory-border);
+    align-items: center;
+  }
+  @media (min-width: 860px) {
+    .stage-row {
+      grid-template-columns: 72px 1.2fr 0.8fr;
+      gap: 2.5rem;
+    }
+  }
+  .stage-num {
+    font-family: var(--font-display);
+    font-size: 2.2rem;
+    color: var(--burgundy);
+    font-weight: 500;
+  }
+  .stage-img img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--warm-ivory-border);
+  }
+  .dimensions-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 1.15rem;
+  }
+  .dimension-cell {
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    background: rgba(23, 14, 25, 0.56);
+    border: 1px solid var(--gold-hairline);
+  }
+  .dimension-num {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--luminous-gold);
+    margin-bottom: 0.5rem;
+  }
+</style>

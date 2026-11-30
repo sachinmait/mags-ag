@@ -1,0 +1,75 @@
+{
+  "intro": "Download official 2027–28 admission guidelines alongside archived school circulars and notices. For the latest session announcements, please also confirm with the school office.",
+  "documents": [
+    {
+      "id": "admissions-2027-28-guidelines",
+      "title": "Admissions 2027–28 — Official Criteria, 100-Point System & Schedule",
+      "category": "Admissions 2027–28",
+      "session": "2027–28",
+      "featured": true,
+      "summary": "Complete entry-level age criteria (Balvatika 1–3 & Class I), 100-point assessment breakdown, 25% EWS/DG/CWSN reservation, DoE guidelines, indicative dates (1 Dec 2026 – 12 Mar 2027) and required documents.",
+      "file": "/downloads/MAGS_Admissions_2027-28_Guidelines.pdf",
+      "badge": "Current · Authoritative"
+    },
+    {
+      "id": "admission-brochure-2026-27",
+      "title": "Admission Brochure (2026–27 Archive)",
+      "category": "Archive",
+      "session": "2026–27",
+      "featured": false,
+      "summary": "Migrated brochure reference from the school archive covering programme overview and facilities. Please refer to the 2027–28 Guidelines for current criteria.",
+      "file": "/downloads/Admission_Brochure_2026-27.pdf",
+      "badge": "Backup Archive"
+    },
+    {
+      "id": "fee-structure-2026-27",
+      "title": "Fee Structure Schedule (2026–27 Archive)",
+      "category": "Archive",
+      "session": "2026–27",
+      "featured": false,
+      "summary": "Migrated reference fee schedule from the 2026–27 backup. Verify prevailing 2027–28 fee details directly with the school office.",
+      "file": "/downloads/Fee_Structure_2026-27.pdf",
+      "badge": "Backup Archive"
+    },
+    {
+      "id": "periodic-test-ii",
+      "title": "Periodic Test II Date Sheet (Classes VI to X)",
+      "category": "Notices",
+      "session": "2026–27",
+      "featured": false,
+      "summary": "Archived examination circular detailing subject-wise dates and timings for Classes VI to X.",
+      "file": "/downloads/MAGS_Periodic_Test_II_Notice.pdf",
+      "badge": "School Notice"
+    },
+    {
+      "id": "class-xi-registration",
+      "title": "Class XI Registration & General Notice Circular",
+      "category": "Notices",
+      "session": "2026–27",
+      "featured": false,
+      "summary": "Archived circular recovered from the school WordPress backup. Confirm current Class XI registration dates with the school office.",
+      "file": "/downloads/MAGS_Class_XI_Registration_Notice.pdf",
+      "badge": "School Notice"
+    },
+    {
+      "id": "winter-uniform-notice",
+      "title": "Winter Uniform Circular",
+      "category": "Notices",
+      "session": "2026–27",
+      "featured": false,
+      "summary": "Archived seasonal uniform circular recovered from the school backup.",
+      "file": "/downloads/MAGS_Winter_Uniform_Notice.pdf",
+      "badge": "School Notice"
+    },
+    {
+      "id": "gurpurab-holiday-notice",
+      "title": "Gurpurab Holiday Notice",
+      "category": "Notices",
+      "session": "2026–27",
+      "featured": false,
+      "summary": "Archived holiday circular recovered from the school backup.",
+      "file": "/downloads/MAGS_Gurpurab_Holiday_Notice.pdf",
+      "badge": "School Notice"
+    }
+  ]
+}

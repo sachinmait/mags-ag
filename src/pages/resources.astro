@@ -1,0 +1,122 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import resourcesData from '../data/resources.json';
+import { withBase } from '../lib/url';
+---
+
+<BaseLayout
+  title="Notices & Downloads"
+  description="Download the official Maharaja Agrasen Global School Admissions 2027–28 Guidelines PDF alongside archived school circulars, fee schedule and notices."
+>
+  <header class="inner-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={withBase('/')}>Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Notices &amp; Downloads</span>
+      </nav>
+      <div class="inner-hero-grid">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.85rem;">OFFICIAL DOCUMENTS &amp; ARCHIVE</span>
+          <h1 class="display-xl">Notices &amp; <em>downloads.</em></h1>
+        </div>
+        <p class="lead">{resourcesData.intro}</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="section section--ivory">
+    <div class="container">
+      <div style="display:flex; flex-direction:column; gap: 1.15rem;">
+        {resourcesData.documents.map((doc) => (
+          <article
+            class={`doc-row ${doc.featured ? 'doc-row--featured' : ''}`}
+            data-reveal
+          >
+            <div style="display:flex; flex-direction:column; gap: 0.45rem;">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap: 0.6rem;">
+                <span class={`doc-badge ${doc.featured ? 'doc-badge--gold' : ''}`}>
+                  {doc.badge}
+                </span>
+                <span style={`font-size: 0.78rem; color: ${doc.featured ? 'var(--luminous-gold)' : 'var(--ink-muted)'};`}>
+                  {doc.category} · Session {doc.session}
+                </span>
+              </div>
+              <h2
+                class="display-sm"
+                style={`color: ${doc.featured ? 'var(--warm-ivory)' : 'var(--ink-dark)'};`}
+              >
+                {doc.title}
+              </h2>
+              <p
+                style={`font-size: 0.94rem; line-height: 1.65; max-width: 68ch; color: ${doc.featured ? 'var(--text-light-muted)' : 'var(--ink-muted)'};`}
+              >
+                {doc.summary}
+              </p>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap: 0.65rem; flex-shrink: 0;">
+              <a
+                href={withBase(doc.file)}
+                class={doc.featured ? 'btn btn--gold' : 'btn btn--burgundy'}
+                download
+              >
+                Download PDF ↓
+              </a>
+              <a
+                href={withBase(doc.file)}
+                target="_blank"
+                rel="noopener"
+                class={doc.featured ? 'btn btn--ghost-light' : 'btn btn--ghost-dark'}
+              >
+                Open ↗
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .doc-row {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: clamp(1.35rem, 2.8vw, 2rem);
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1px solid var(--warm-ivory-border);
+  }
+  @media (min-width: 820px) {
+    .doc-row {
+      flex-direction: row;
+      align-items: center;
+    }
+  }
+  .doc-row--featured {
+    background: linear-gradient(150deg, var(--midnight) 0%, var(--burgundy) 100%);
+    border-color: var(--luminous-gold);
+    box-shadow: 0 24px 56px -26px rgba(84, 35, 46, 0.55);
+  }
+  .doc-badge {
+    display: inline-block;
+    padding: 0.24rem 0.7rem;
+    border-radius: var(--radius-pill);
+    background: var(--warm-ivory-soft);
+    border: 1px solid var(--warm-ivory-border);
+    color: var(--burgundy);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .doc-badge--gold {
+    background: rgba(234, 193, 128, 0.18);
+    border-color: var(--luminous-gold);
+    color: var(--luminous-gold);
+  }
+</style>

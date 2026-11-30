@@ -1,0 +1,131 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import academicsData from '../data/academics.json';
+import galleriesData from '../data/galleries.json';
+import { withBase } from '../lib/url';
+
+const labAlbum = galleriesData.albums.find((a) => a.id === 'computer-lab')!;
+---
+
+<BaseLayout
+  title="Campus & Facilities"
+  description="Tour Maharaja Agrasen Global School's Sector-22, Rohini campus: Library, Computer, Mathematics, Biotechnology and Chemistry Labs, Sports and Cultural spaces."
+>
+  <header class="inner-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={withBase('/')}>Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Campus &amp; Facilities</span>
+      </nav>
+      <div class="inner-hero-grid">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.85rem;">1, LAKHI RAM PARK · SECTOR-22, ROHINI</span>
+          <h1 class="display-xl">Campus &amp; <em>facilities.</em></h1>
+        </div>
+        <p class="lead">
+          A well-equipped, safe and stimulating environment for academic inquiry, digital creation, sport and the performing arts.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <section class="section section--ivory">
+    <div class="container">
+      <!-- Architectural Lead Photograph -->
+      <figure style="margin: 0 0 clamp(3rem, 5vw, 4.5rem);" data-reveal>
+        <img
+          src={withBase('/images/school-building.jpg')}
+          alt="Maharaja Agrasen Global School campus building in Sector-22, Rohini, Delhi"
+          style="width:100%; aspect-ratio: 21 / 10; object-fit: cover; border-radius: var(--radius-lg); border: 1px solid var(--warm-ivory-border);"
+        />
+        <figcaption style="margin-top: 0.75rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap: 0.5rem; font-size: 0.85rem; color: var(--ink-muted);">
+          <span>Maharaja Agrasen Global School · Solar-equipped multi-storey campus in Rohini</span>
+          <a href={withBase('/contact/')} style="color: var(--burgundy); font-weight: 600;">Schedule a campus visit →</a>
+        </figcaption>
+      </figure>
+
+      <!-- Editorial Alternating Facilities Showcase -->
+      <div style="display:flex; flex-direction:column; gap: clamp(2.5rem, 5vw, 4rem);">
+        {academicsData.facilities.map((facility, idx) => (
+          <article class={`facility-row ${idx % 2 === 1 ? 'facility-row--alt' : ''}`} data-reveal>
+            <div class="facility-copy">
+              <span class="eyebrow" style="margin-bottom: 0.6rem;">{facility.num} / {facility.category}</span>
+              <h2 class="display-md" style="color: var(--ink-dark); margin-bottom: 0.75rem;">
+                {facility.title}
+              </h2>
+              <p style="font-size: 1rem; line-height: 1.75; color: var(--ink-muted); max-width: 52ch;">
+                {facility.summary}
+              </p>
+            </div>
+            <div class="facility-media">
+              <img src={withBase(facility.image)} alt={facility.title} loading="lazy" />
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Inside the Computer Laboratory Photo Strip -->
+  <section class="section section--midnight">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap: 1rem; margin-bottom: 2rem;" data-reveal>
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.65rem;">HANDS-ON LEARNING IN ACTION</span>
+          <h2 class="display-md">Inside our <em>Computer Laboratory.</em></h2>
+        </div>
+        <a href={withBase('/galleries/#computer-lab')} class="editorial-link" style="color: var(--luminous-gold);">
+          View full Computer Lab album ↗
+        </a>
+      </div>
+
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem;">
+        {labAlbum.photos.slice(0, 4).map((p) => (
+          <figure style="margin:0;" data-reveal>
+            <img
+              src={withBase(p.src)}
+              alt={p.alt}
+              loading="lazy"
+              style="width:100%; aspect-ratio: 4 / 3; object-fit:cover; border-radius: var(--radius-md); border: 1px solid var(--gold-hairline);"
+            />
+            <figcaption style="margin-top: 0.55rem; font-size: 0.82rem; color: var(--text-light-muted);">
+              {p.caption}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .facility-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    align-items: center;
+    padding-bottom: clamp(2.5rem, 4.5vw, 3.5rem);
+    border-bottom: 1px solid var(--warm-ivory-border);
+  }
+  .facility-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+  @media (min-width: 860px) {
+    .facility-row {
+      grid-template-columns: 1fr 1.05fr;
+      gap: 3.5rem;
+    }
+    .facility-row--alt .facility-copy {
+      order: 2;
+    }
+  }
+  .facility-media img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--warm-ivory-border);
+  }
+</style>

@@ -1,0 +1,102 @@
+{
+  "albums": [
+    {
+      "id": "computer-lab",
+      "title": "Computer Laboratory",
+      "category": "Campus",
+      "description": "Our students at work in the school's computer laboratory — cultivating digital confidence and inquiry.",
+      "cover": "/images/computer-lab-05.jpg",
+      "photos": [
+        { "src": "/images/computer-lab-01.jpg", "alt": "Computer Laboratory — students learning at workstations", "caption": "Focused hands-on computing session" },
+        { "src": "/images/computer-lab-02.jpg", "alt": "Young student typing intently at a computer workstation", "caption": "Early digital fluency and keyboard mastery" },
+        { "src": "/images/computer-lab-03.jpg", "alt": "Computer Laboratory wide classroom view", "caption": "Dedicated workstations in a sunlit lab" },
+        { "src": "/images/computer-lab-04.jpg", "alt": "Students collaborating on class exercises in the computer lab", "caption": "Guided practical learning" },
+        { "src": "/images/computer-lab-05.jpg", "alt": "MAGS students focused on screens in uniform", "caption": "Curiosity in action" },
+        { "src": "/images/computer-lab-06.jpg", "alt": "Students practicing coding and document skills", "caption": "Building problem-solving habits" },
+        { "src": "/images/computer-lab-07.jpg", "alt": "Middle school learners exploring applications in the lab", "caption": "Technology supporting CBSE curriculum" },
+        { "src": "/images/computer-lab-08.jpg", "alt": "Students engaged during practical computer period", "caption": "Individual attention for every learner" }
+      ]
+    },
+    {
+      "id": "annual-function",
+      "title": "Annual Function",
+      "category": "Cultural",
+      "description": "Colour, music, drama and joyful expression from the school's Annual Function and cultural showcases.",
+      "cover": "/images/annual-function-04.jpg",
+      "photos": [
+        { "src": "/images/annual-function-01.jpg", "alt": "Annual Function student cultural dance formation", "caption": "Rhythm and teamwork on stage" },
+        { "src": "/images/annual-function-02.jpg", "alt": "Students performing in traditional attire at Annual Function", "caption": "Celebrating Indian heritage through dance" },
+        { "src": "/images/annual-function-03.jpg", "alt": "Stage drama and choral performance at MAGS", "caption": "Young voices finding confidence" },
+        { "src": "/images/annual-function-04.jpg", "alt": "Patriotic pyramid dance performance at MAGS Annual Function", "caption": "Pride, balance and joyful expression" },
+        { "src": "/images/annual-function-05.jpg", "alt": "Colourful student ensemble during Annual Function", "caption": "Every child shines in the spotlight" },
+        { "src": "/images/annual-function-06.jpg", "alt": "Students presenting cultural showcase", "caption": "Creative storytelling on stage" },
+        { "src": "/images/annual-function-07.jpg", "alt": "Students performing Jammu and Kashmir tableau in school courtyard", "caption": "Unity in diversity — cultural assembly" },
+        { "src": "/images/annual-function-08.jpg", "alt": "Finale celebration at the Annual Function", "caption": "Shared pride with parents and teachers" }
+      ]
+    },
+    {
+      "id": "teachers-day",
+      "title": "Teachers' Day",
+      "category": "Events",
+      "description": "Celebrating the mentors who kindle the inner light of every student on Teachers' Day.",
+      "cover": "/images/teachers-day-07.jpg",
+      "photos": [
+        { "src": "/images/teachers-day-01.jpg", "alt": "Teachers' Day celebration at MAGS", "caption": "Honouring our dedicated educators" },
+        { "src": "/images/teachers-day-02.jpg", "alt": "Faculty members greeted during Teachers' Day", "caption": "Warmth and gratitude across campus" },
+        { "src": "/images/teachers-day-03.jpg", "alt": "Teachers participating in Teachers' Day festivities", "caption": "Moments of joy among mentors" },
+        { "src": "/images/teachers-day-04.jpg", "alt": "Faculty smiles during Teachers' Day gathering", "caption": "Spirit of fellowship" },
+        { "src": "/images/teachers-day-05.jpg", "alt": "Teachers' Day tribute and felicitations", "caption": "Celebrating dedication to learning" },
+        { "src": "/images/teachers-day-06.jpg", "alt": "Teachers sharing celebratory moments at school", "caption": "Mentors who inspire every day" },
+        { "src": "/images/teachers-day-07.jpg", "alt": "Full MAGS faculty group portrait on Teachers' Day", "caption": "The MAGS teaching family" }
+      ]
+    },
+    {
+      "id": "new-session",
+      "title": "New Academic Session",
+      "category": "Events",
+      "description": "Welcoming each new academic year with a serene Vedic Havan ceremony in the school courtyard.",
+      "cover": "/images/new-session-03.jpg",
+      "photos": [
+        { "src": "/images/new-session-01.jpg", "alt": "New Academic Session Vedic Havan ceremony", "caption": "Auspicious beginnings for a new year" },
+        { "src": "/images/new-session-02.jpg", "alt": "School leadership and faculty offering prayers", "caption": "Seeking wisdom and clarity" },
+        { "src": "/images/new-session-03.jpg", "alt": "MAGS community gathered in the sunlit atrium for New Session Havan", "caption": "Together in the central courtyard" },
+        { "src": "/images/new-session-04.jpg", "alt": "Students and teachers participating in the Havan", "caption": "Rooted in timeless values" },
+        { "src": "/images/new-session-05.jpg", "alt": "Dignitaries and educators welcoming the new session", "caption": "Shared purpose for the year ahead" },
+        { "src": "/images/new-session-06.jpg", "alt": "Blessings and prayers at MAGS", "caption": "Kindling the inner lamp" },
+        { "src": "/images/new-session-07.jpg", "alt": "Community warmth during New Session opening", "caption": "Welcoming returning and new families" }
+      ]
+    },
+    {
+      "id": "ram-navami",
+      "title": "Ram Navami Hawan",
+      "category": "Events",
+      "description": "The school community gathers in devotion, floral showers and fellowship for the Ram Navami Hawan.",
+      "cover": "/images/ram-navami-08.jpg",
+      "photos": [
+        { "src": "/images/ram-navami-01.jpg", "alt": "Ram Navami Hawan preparations and sacred fire", "caption": "Sacred fire and serene prayers" },
+        { "src": "/images/ram-navami-02.jpg", "alt": "Leadership and faculty seated at Ram Navami Hawan", "caption": "Devotion and reflection" },
+        { "src": "/images/ram-navami-03.jpg", "alt": "Students joining the Ram Navami ceremony", "caption": "Cultural grounding for young minds" },
+        { "src": "/images/ram-navami-04.jpg", "alt": "Offerings during Ram Navami Hawan at MAGS", "caption": "Tradition lived with warmth" },
+        { "src": "/images/ram-navami-05.jpg", "alt": "Faculty gathered in festive green sarees for Ram Navami", "caption": "Festive grace across campus" },
+        { "src": "/images/ram-navami-06.jpg", "alt": "Chanting and prayers during Hawan", "caption": "Peace and harmony" },
+        { "src": "/images/ram-navami-07.jpg", "alt": "Community members offering ahuti during Hawan", "caption": "Shared spiritual heritage" },
+        { "src": "/images/ram-navami-08.jpg", "alt": "Flower petals showered over the sacred fire during Ram Navami Hawan", "caption": "Petals of joy and blessing" }
+      ]
+    },
+    {
+      "id": "inauguration",
+      "title": "School Inauguration",
+      "category": "Events",
+      "description": "Milestone memories from the inauguration of Maharaja Agrasen Global School with trustees, guests and educators.",
+      "cover": "/images/inauguration-03.jpg",
+      "photos": [
+        { "src": "/images/inauguration-01.jpg", "alt": "Guests arriving for the MAGS School Inauguration", "caption": "A landmark day for Rohini" },
+        { "src": "/images/inauguration-02.jpg", "alt": "Trustees and dignitaries welcomed on campus", "caption": "Warm traditional welcome" },
+        { "src": "/images/inauguration-03.jpg", "alt": "Dignitaries walking through the campus during inauguration", "caption": "Celebrating a vision realised" },
+        { "src": "/images/inauguration-04.jpg", "alt": "Ceremonial moments at the MAGS inauguration", "caption": "Inaugurating new spaces of learning" },
+        { "src": "/images/inauguration-05.jpg", "alt": "Leadership addressing the inaugural assembly", "caption": "Sharing the MATES vision" },
+        { "src": "/images/inauguration-06.jpg", "alt": "Community gathering at the School Inauguration", "caption": "Beginning a journey of excellence" }
+      ]
+    }
+  ]
+}

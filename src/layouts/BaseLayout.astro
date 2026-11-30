@@ -1,0 +1,128 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import '@fontsource/cormorant-garamond/400.css';
+import '@fontsource/cormorant-garamond/400-italic.css';
+import '@fontsource/cormorant-garamond/500.css';
+import '@fontsource/cormorant-garamond/500-italic.css';
+import '@fontsource/cormorant-garamond/600.css';
+import '@fontsource/plus-jakarta-sans/400.css';
+import '@fontsource/plus-jakarta-sans/500.css';
+import '@fontsource/plus-jakarta-sans/600.css';
+import '@fontsource/plus-jakarta-sans/700.css';
+import '@fontsource/noto-serif-devanagari/500.css';
+import '@fontsource/noto-serif-devanagari/600.css';
+import '../styles/global.css';
+import SiteHeader from '../components/SiteHeader';
+import MotionController from '../components/MotionController';
+import schoolData from '../data/school.json';
+import { withBase } from '../lib/url';
+
+interface Props {
+  title: string;
+  description?: string;
+  pagefindIndex?: boolean;
+}
+
+const {
+  title,
+  description = 'Maharaja Agrasen Global School, Rohini, Delhi — आत्म दीपो भवः (Be your own light). Admissions 2027–28, CBSE Academics, Campus & Community.',
+  pagefindIndex = true,
+} = Astro.props;
+
+const currentPath = Astro.url.pathname;
+const fullTitle = title.includes('MAGS') ? title : `${title} | Maharaja Agrasen Global School`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#170E19" />
+    <link rel="icon" type="image/png" href={withBase('/images/logo.png')} />
+    <title>{fullTitle}</title>
+    <ClientRouter />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <SiteHeader client:load currentPath={currentPath} />
+    <MotionController client:idle />
+
+    <main id="main" {...(pagefindIndex ? { 'data-pagefind-body': '' } : {})}>
+      <slot />
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href={withBase('/')} class="brand-lockup" style="margin-bottom: 1.15rem;">
+              <span class="brand-crest">
+                <img src={withBase('/images/logo.png')} alt="Maharaja Agrasen Global School Crest" width="36" height="36" />
+              </span>
+              <span class="brand-text">
+                <span class="brand-name">Maharaja Agrasen Global School</span>
+                <span class="brand-sub">Sector-22, Rohini, Delhi</span>
+              </span>
+            </a>
+            <p class="devanagari" lang="hi" style="font-size: 1.35rem; color: var(--luminous-gold); margin-bottom: 0.25rem;">
+              {schoolData.motto.sanskrit}
+            </p>
+            <p style="font-family: var(--font-display); font-style: italic; font-size: 1.1rem; color: var(--text-light-muted); margin-bottom: 1rem;">
+              {schoolData.motto.english}
+            </p>
+            <p style="font-size: 0.86rem; color: var(--text-light-subtle); max-width: 34ch; line-height: 1.65;">
+              Sponsored by Maharaja Agrasen Technical Education Society (MATES), Delhi · Rated a School of Excellence by the Indian Talent Olympiad (2024).
+            </p>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Discover MAGS</h2>
+            <ul class="footer-links">
+              <li><a href={withBase('/our-school/')}>Our School &amp; Heritage</a></li>
+              <li><a href={withBase('/leadership/')}>Leadership Messages</a></li>
+              <li><a href={withBase('/academics/')}>Academics &amp; Counselling</a></li>
+              <li><a href={withBase('/campus/')}>Campus &amp; Facilities</a></li>
+              <li><a href={withBase('/galleries/')}>School Galleries</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">For Families</h2>
+            <ul class="footer-links">
+              <li><a href={withBase('/admissions/')}>Admissions 2027–28</a></li>
+              <li><a href={withBase('/resources/')}>Notices &amp; Downloads</a></li>
+              <li><a href={withBase('/contact/')}>Visit &amp; Contact Us</a></li>
+              <li><a href={withBase('/search/')}>Search the Website</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Visit the Campus</h2>
+            <address style="font-style: normal; font-size: 0.9rem; color: var(--text-light-muted); line-height: 1.7; margin-bottom: 1rem;">
+              1, Lakhi Ram Park, Opp. Sector-22,<br />
+              Rohini, Delhi – 110086
+            </address>
+            <ul class="footer-links" style="gap: 0.4rem;">
+              {schoolData.contact.phones.map((p) => (
+                <li>
+                  <a href={p.href}>{p.display}</a>
+                </li>
+              ))}
+              <li style="font-size: 0.84rem; color: var(--antique-gold); padding-top: 0.35rem;">
+                {schoolData.contact.hours}
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© {new Date().getFullYear()} Maharaja Agrasen Global School, Rohini, Delhi. All rights reserved.</span>
+          <span>Midnight Burgundy — The World of MAGS · Static Production Edition</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

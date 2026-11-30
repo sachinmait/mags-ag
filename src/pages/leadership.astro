@@ -1,0 +1,169 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import leadershipData from '../data/leadership.json';
+import { withBase } from '../lib/url';
+---
+
+<BaseLayout
+  title="Leadership Messages"
+  description="Read messages from Patron Dr. Nand Kishore Garg, Chairman Er. T.R. Garg, and Principal Mrs. Meetu Aggarwal of Maharaja Agrasen Global School."
+>
+  <header class="inner-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={withBase('/')}>Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Leadership Messages</span>
+      </nav>
+      <div class="inner-hero-grid">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.85rem;">STEWARDSHIP &amp; GUIDANCE</span>
+          <h1 class="display-xl">Voices of <em>leadership.</em></h1>
+        </div>
+        <p class="lead">{leadershipData.intro}</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="section section--ivory">
+    <div class="container" style="display:flex; flex-direction:column; gap: clamp(3.5rem, 6vw, 5.5rem);">
+      {leadershipData.leaders.map((leader, idx) => (
+        <article
+          id={leader.id}
+          class={`leader-row ${idx % 2 === 1 ? 'leader-row--reverse' : ''}`}
+          data-reveal
+        >
+          <div class="leader-portrait-col">
+            <div class="leader-portrait-frame">
+              <img src={withBase(leader.image)} alt={`${leader.name}, ${leader.role}`} loading="lazy" />
+            </div>
+            <div style="margin-top: 1rem;">
+              <span class="eyebrow" style="margin-bottom: 0.35rem;">0{leader.order} / {leader.shortRole}</span>
+              <h2 class="display-md" style="color: var(--ink-dark);">{leader.name}</h2>
+              <p style="font-size: 0.88rem; color: var(--ink-muted); margin-top: 0.2rem;">{leader.role}</p>
+            </div>
+          </div>
+
+          <div class="leader-copy-col">
+            <blockquote class="leader-pullquote">
+              “{leader.pullquote}”
+            </blockquote>
+
+            <div style="display:flex; flex-direction:column; gap: 0.95rem; font-size: 1rem; line-height: 1.78; color: var(--ink-muted);">
+              {leader.paragraphs.map((p) => (
+                <p>{p}</p>
+              ))}
+            </div>
+
+            {leader.pillars && (
+              <div class="principal-pillars">
+                {leader.pillars.map((pillar) => (
+                  <div class="pillar-item">
+                    <strong>{pillar.title}</strong>
+                    <p>{pillar.text}</p>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {leader.closing && (
+              <p style="margin-top: 1.25rem; font-family: var(--font-display); font-style: italic; font-size: 1.3rem; color: var(--burgundy);">
+                {leader.closing}
+              </p>
+            )}
+
+            {leader.institutionalNote && (
+              <p style="margin-top: 1rem; font-size: 0.82rem; color: var(--ink-muted); padding: 0.75rem 1rem; border-radius: var(--radius-sm); background: var(--warm-ivory-soft); border-left: 2px solid var(--antique-gold);">
+                {leader.institutionalNote}
+              </p>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .leader-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-bottom: clamp(3rem, 5vw, 4.5rem);
+    border-bottom: 1px solid var(--warm-ivory-border);
+    align-items: start;
+  }
+
+  .leader-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+
+  @media (min-width: 900px) {
+    .leader-row {
+      grid-template-columns: 320px 1fr;
+      gap: 4rem;
+    }
+    .leader-row--reverse {
+      grid-template-columns: 1fr 320px;
+    }
+    .leader-row--reverse .leader-portrait-col {
+      order: 2;
+    }
+  }
+
+  .leader-portrait-frame {
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid rgba(199, 155, 86, 0.45);
+    box-shadow: 0 24px 50px -28px rgba(84, 35, 46, 0.32);
+  }
+
+  .leader-portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+  }
+
+  .leader-pullquote {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(1.45rem, 2.3vw, 2rem);
+    line-height: 1.28;
+    color: var(--burgundy);
+    padding-left: 1.35rem;
+    border-left: 2px solid var(--antique-gold);
+    margin-bottom: 1.5rem;
+  }
+
+  .principal-pillars {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .pillar-item {
+    padding: 1.15rem 1.25rem;
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1px solid var(--warm-ivory-border);
+  }
+
+  .pillar-item strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.22rem;
+    color: var(--burgundy);
+    margin-bottom: 0.35rem;
+  }
+
+  .pillar-item p {
+    font-size: 0.9rem;
+    line-height: 1.62;
+    color: var(--ink-muted);
+  }
+</style>

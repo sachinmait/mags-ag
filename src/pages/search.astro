@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchPageWidget from '../components/SearchPageWidget';
+import { withBase } from '../lib/url';
+---
+
+<BaseLayout
+  title="Search Maharaja Agrasen Global School"
+  description="Instantly search across Maharaja Agrasen Global School pages: Admissions 2027–28, Academics, Campus, Leadership, Galleries and Downloads."
+  pagefindIndex={false}
+>
+  <header class="inner-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={withBase('/')}>Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Search</span>
+      </nav>
+      <div class="inner-hero-grid">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.85rem;">LOCAL STATIC SEARCH · PAGEFIND</span>
+          <h1 class="display-xl">Find anything at <em>MAGS.</em></h1>
+        </div>
+        <p class="lead">
+          100% local, privacy-preserving search powered by Pagefind — zero external servers or tracking.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <section class="section section--ivory">
+    <div class="container container--narrow">
+      <SearchPageWidget client:load />
+    </div>
+  </section>
+</BaseLayout>

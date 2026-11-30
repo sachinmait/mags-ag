@@ -1,0 +1,102 @@
+{
+  "name": "Maharaja Agrasen Global School",
+  "shortName": "MAGS",
+  "motto": {
+    "sanskrit": "आत्म दीपो भवः",
+    "english": "Be your own light.",
+    "full": "आत्म दीपो भवः — Be your own light.",
+    "attribution": "Words of the Buddha, illuminating every child's inner spark",
+    "explanation": "Our motto embodies a unique approach to learning: true learning comes from within. The traditional diya — the oil lamp in the school's logo — is a metaphor for the ignited light within every child."
+  },
+  "hero": {
+    "headline": "Every child is a world of possibilities.",
+    "eyebrow": "Rohini, Delhi · Maharaja Agrasen Global School",
+    "subcopy": "Where ancient wisdom meets luminous curiosity — nurturing confident, compassionate thinkers from Balvatika onwards."
+  },
+  "contact": {
+    "addressLines": [
+      "Maharaja Agrasen Global School",
+      "1, Lakhi Ram Park, Opp. Sector-22,",
+      "Rohini, Delhi – 110086"
+    ],
+    "shortAddress": "1, Lakhi Ram Park, Opp. Sector-22, Rohini, Delhi – 110086",
+    "phones": [
+      { "label": "School Office & Mobile", "display": "+91 89206 65645", "href": "tel:+918920665645" },
+      { "label": "School Landline", "display": "011-8448186948", "href": "tel:+91118448186948" }
+    ],
+    "hours": "Monday to Saturday, 8:00 am – 2:00 pm",
+    "website": "https://mags.school",
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Maharaja+Agrasen+Global+School+Sector+22+Rohini+Delhi+110086"
+  },
+  "heritage": {
+    "title": "Maharaja Agrasen — The Legendary King",
+    "paragraphs": [
+      "Maharaja Agrasen Global School and its sister institutions are named after an ancient Indian king — Maharaja Agrasen. He established a deeply egalitarian society in his empire, with Agroha in North India as the capital.",
+      "His core philosophy was rooted in inclusive governance, social equality, and economic empowerment through entrepreneurship, trade and commerce. His era is renowned for a unique “one brick, one coin” policy, under which existing citizens supported new immigrants — helping every newcomer build a home and a livelihood.",
+      "It is this spirit of inclusion, service and self-reliance that the school carries forward today."
+    ]
+  },
+  "society": {
+    "name": "Maharaja Agrasen Technical Education Society (MATES), Delhi",
+    "founded": 1998,
+    "founderChairman": "Dr. Nand Kishore Garg",
+    "groupStudents": "10,000+",
+    "recognition": "Rated a School of Excellence by the Indian Talent Olympiad (2024)",
+    "paragraphs": [
+      "Maharaja Agrasen Global School is sponsored by the Maharaja Agrasen Technical Education Society, Delhi.",
+      "The Society was founded in 1998 with the vision to establish institutions of excellence — to provide quality education to our youth and to infuse them with the noble values of Indian culture and a spirit of service to the community, to the nation and to humanity.",
+      "The founding members of the Society include distinguished educationists, captains of industry, senior civil servants and leading social activists. The Founder Chairman of the Society is Dr. Nand Kishore Garg, eminent for his long years of public service.",
+      "The Institute of Technology and the Institute of Management Studies, Delhi are affiliated to Guru Gobind Singh Indraprastha University, Delhi. Both institutes are nationally accredited by the National Board of Accreditation with an A++ ranking.",
+      "Maharaja Agrasen University has been incorporated by an Act of the Government of Himachal Pradesh. The University was inaugurated by the then Hon'ble President of India, Shri Pranab Mukherjee, on 21 May 2013.",
+      "To cater to school education from the pre-primary years onwards, Maharaja Agrasen Global School was established in 2010. The school has been rated a School of Excellence by the Indian Talent Olympiad in 2024."
+    ],
+    "timeline": [
+      { "year": "1998", "title": "MATES Founded in Delhi", "detail": "Maharaja Agrasen Technical Education Society established by visionary educationists, industry leaders, civil servants and social activists." },
+      { "year": "1999", "title": "Maharaja Agrasen Institute of Technology (MAIT)", "detail": "Established in Delhi; affiliated to GGSIPU and accredited by NBA with an A++ ranking." },
+      { "year": "2003", "title": "Maharaja Agrasen Institute of Management Studies (MAIMS)", "detail": "Established in Delhi; affiliated to GGSIPU and nationally accredited by NBA with an A++ ranking." },
+      { "year": "2010", "title": "Maharaja Agrasen Global School (MAGS)", "detail": "Established in Rohini, Delhi to nurture children from the pre-primary years onwards in a joyful, values-rooted ecosystem." },
+      { "year": "2013", "title": "Maharaja Agrasen University, Baddi", "detail": "Incorporated by an Act of the Government of Himachal Pradesh and inaugurated by Hon'ble President of India Shri Pranab Mukherjee on 21 May 2013." },
+      { "year": "2023", "title": "Maharaja Agrasen Business School, Delhi", "detail": "Expanding the Society's continuum of Nursery-to-PhD excellence." },
+      { "year": "2024", "title": "School of Excellence Recognition", "detail": "Maharaja Agrasen Global School rated a School of Excellence by the Indian Talent Olympiad." }
+    ]
+  },
+  "mission": {
+    "title": "Our Vision & Mission",
+    "paragraphs": [
+      "The school's mission is spelled out in the motto in the school's logo — “आत्म दीपो भवः”, “Be your own light.” This embodies a unique approach to learning: true learning comes from within.",
+      "The traditional diya — the oil lamp in the logo — is a metaphor for the ignited light within every child.",
+      "In practical terms, the mission of the school is to nurture every student to his or her fullest potential — to ultimately evolve into the best version of themselves in skill development and intellectual growth, with a spirit of service to the community, the country and humanity.",
+      "To achieve this, the best pedagogy, best practices, best systems of teaching and learning, and a model eco-system are adopted by the best-qualified and fully motivated teachers."
+    ],
+    "mottoReflection": [
+      "“आत्म दीपो भवः” — “Be your own light.”",
+      "These words of the Buddha are the guiding light of the school. They call on every student to kindle the lamp of knowledge, character and self-belief within — and to walk their own path with confidence, compassion and courage."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What is Maharaja Agrasen Global School's educational philosophy?",
+      "answer": "Guided by our motto “आत्म दीपो भवः — Be your own light”, we believe true learning begins within. Like the traditional diya in our crest, every child carries an inner flame of curiosity, character and creativity that our teachers gently kindle through conceptual CBSE academics, values and joyful exploration.",
+      "linkLabel": "Explore Our School",
+      "linkHref": "/our-school/"
+    },
+    {
+      "question": "When do Admissions 2027–28 open for Balvatika and Class I?",
+      "answer": "For the 2027–28 academic session, registration is scheduled to commence on 1 December 2026 and close on 28 December 2026, with the First Admission List on 20 January 2027 and Second List on 5 February 2027. Admissions follow transparent Directorate of Education (DoE) NCT of Delhi guidelines and a 100-point criteria system.",
+      "linkLabel": "View Admissions 2027–28",
+      "linkHref": "/admissions/"
+    },
+    {
+      "question": "What facilities and laboratories can students experience on campus?",
+      "answer": "Our Rohini campus offers a well-stocked Library, dedicated Computer, Mathematics, Biotechnology and Chemistry Laboratories, Sports Facilities, and vibrant Music, Dance, Drama & Cultural spaces within a safe, welcoming building.",
+      "linkLabel": "Tour Campus & Facilities",
+      "linkHref": "/campus/"
+    },
+    {
+      "question": "Where is the school located and what are office hours?",
+      "answer": "MAGS is located at 1, Lakhi Ram Park, Opp. Sector-22, Rohini, Delhi – 110086. Parents are warmly welcomed to visit or call the school office (+91 89206 65645 / 011-8448186948) from Monday to Saturday, 8:00 am – 2:00 pm.",
+      "linkLabel": "Plan a Campus Visit",
+      "linkHref": "/contact/"
+    }
+  ]
+}

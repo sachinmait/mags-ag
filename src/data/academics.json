@@ -1,0 +1,117 @@
+{
+  "overview": {
+    "headline": "Beyond the textbook.",
+    "lead": "Maharaja Agrasen Global School follows a strong CBSE curriculum, taught by a dedicated faculty who ensure conceptual clarity and excellence in every subject.",
+    "body": "Our classrooms go beyond textbooks — with technology, creativity and critical thinking — to prepare students for the world of tomorrow, while discipline, respect and responsibility shape them into citizens of integrity."
+  },
+  "stages": [
+    {
+      "code": "01",
+      "name": "Early Years (Balvatika 1 – 3)",
+      "grades": "Pre-School / Nursery, LKG & UKG",
+      "description": "A gentle, joyful beginning rooted in play-led inquiry, rhythm, stories, language fluency and wonder — building security and curiosity from day one.",
+      "image": "/images/new-session-03.jpg"
+    },
+    {
+      "code": "02",
+      "name": "Primary Years",
+      "grades": "Classes I – V",
+      "description": "Strong foundational literacy, numeracy, environmental awareness and creative arts, encouraging children to ask bold questions and discover their own voice.",
+      "image": "/images/computer-lab-02.jpg"
+    },
+    {
+      "code": "03",
+      "name": "Middle School",
+      "grades": "Classes VI – VIII",
+      "description": "Hands-on exploration in Computer, Mathematics and Science laboratories alongside cultural expression, teamwork and critical reasoning.",
+      "image": "/images/computer-lab-05.jpg"
+    },
+    {
+      "code": "04",
+      "name": "Secondary & Senior Secondary",
+      "grades": "Classes IX – XII",
+      "description": "Focused CBSE academic depth, analytical problem-solving, research habits, mentoring and preparation for higher education and purposeful citizenship.",
+      "image": "/images/annual-function-04.jpg"
+    }
+  ],
+  "scholarships": {
+    "title": "Scholarships",
+    "intro": "The school encourages and rewards merit and supports deserving students through dedicated institutional scholarships:",
+    "types": [
+      {
+        "title": "Merit Scholarships",
+        "description": "Awarded on the basis of outstanding academic excellence and sustained intellectual commitment."
+      },
+      {
+        "title": "Merit-cum-Means Scholarships",
+        "description": "Awarded to meritorious students who also require financial support, echoing Maharaja Agrasen's timeless ethos of inclusive opportunity."
+      }
+    ]
+  },
+  "counselling": {
+    "title": "Holistic Student Counselling",
+    "intro": "Every child grows in their own rhythm. MAGS provides caring, attentive counselling across five interconnected dimensions of a young person's journey:",
+    "dimensions": [
+      { "num": "01", "name": "Personal", "detail": "Emotional wellbeing, self-awareness, confidence and resilience." },
+      { "num": "02", "name": "Educational", "detail": "Study habits, conceptual support, learning styles and academic pathways." },
+      { "num": "03", "name": "Developmental", "detail": "Age-appropriate milestones, curiosity and healthy habits across growing years." },
+      { "num": "04", "name": "Social", "detail": "Empathy, friendship, collaboration, respect and responsible citizenship." },
+      { "num": "05", "name": "Spiritual & Cultural", "detail": "Inner stillness, Indian heritage, gratitude and a spirit of service." }
+    ]
+  },
+  "activities": {
+    "title": "Music, Dance, Drama & Culture",
+    "description": "A rich programme of music, dance, drama and cultural celebration gives every child a stage to discover their voice, celebrate India's heritage and shine in front of their school community.",
+    "image": "/images/annual-function-07.jpg"
+  },
+  "facilities": [
+    {
+      "id": "campus-building",
+      "num": "01",
+      "title": "Purpose-Built Campus",
+      "category": "Architecture",
+      "summary": "A bright, safe and welcoming multi-storey campus with sunlit corridors, spacious classrooms and solar-powered sustainability in Rohini, Sector-22.",
+      "image": "/images/school-building.jpg"
+    },
+    {
+      "id": "computer-lab",
+      "num": "02",
+      "title": "Computer Laboratory",
+      "category": "Technology",
+      "summary": "Individual workstations where students develop digital fluency, logical thinking and hands-on technological confidence from an early age.",
+      "image": "/images/computer-lab-05.jpg"
+    },
+    {
+      "id": "science-math-labs",
+      "num": "03",
+      "title": "Mathematics, Biotechnology & Chemistry Laboratories",
+      "category": "Inquiry & Science",
+      "summary": "Dedicated Mathematics, Biotechnology and Chemistry laboratories supporting enquiry-led experimentation and conceptual mastery.",
+      "image": "/images/computer-lab-07.jpg"
+    },
+    {
+      "id": "library",
+      "num": "04",
+      "title": "School Library",
+      "category": "Reading & Research",
+      "summary": "A well-stocked sanctuary for reading, research and a lifelong love of books, curated with age-appropriate collections for every class.",
+      "image": "/images/computer-lab-01.jpg"
+    },
+    {
+      "id": "sports",
+      "num": "05",
+      "title": "Sports Facilities",
+      "category": "Fitness & Spirit",
+      "summary": "Structured physical education and team games that build stamina, fair play, resilience and leadership that last far beyond the playground.",
+      "image": "/images/annual-function-01.jpg"
+    },
+    {
+      "id": "arts-culture",
+      "num": "06",
+      "title": "Music, Dance, Drama & Cultural Spaces",
+      "category": "Expression",
+      "summary": "Dedicated spaces for classical and contemporary performance, seasonal celebrations, assemblies and creative storytelling.",
+      "image": "/images/annual-function-04.jpg"
+    }
+  ]
+}

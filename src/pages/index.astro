@@ -1,0 +1,531 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import UniverseHero from '../components/UniverseHero';
+import AudienceExperience from '../components/AudienceExperience';
+import ScrollStorytelling from '../components/ScrollStorytelling';
+import schoolData from '../data/school.json';
+import admissionsData from '../data/admissions.json';
+import leadershipData from '../data/leadership.json';
+import academicsData from '../data/academics.json';
+import { withBase } from '../lib/url';
+
+const principal = leadershipData.leaders.find((l) => l.id === 'principal')!;
+const patron = leadershipData.leaders.find((l) => l.id === 'patron')!;
+---
+
+<BaseLayout
+  title="Maharaja Agrasen Global School — Midnight Burgundy: The World of MAGS"
+  description="Every child is a world of possibilities. Explore Maharaja Agrasen Global School, Sector-22, Rohini, Delhi — आत्म दीपो भवः (Be your own light) and Admissions 2027–28."
+>
+  <!-- 1. Interactive 3D Hero Universe -->
+  <UniverseHero client:only="react">
+    <div slot="fallback" class="universe-hero" style="min-height: 100svh; display:flex; align-items:center; justify-content:center;">
+      <div class="container" style="padding-block: 6rem;">
+        <span class="eyebrow" style="margin-bottom: 1rem;">{schoolData.hero.eyebrow}</span>
+        <h1 class="display-xl" style="max-width: 14ch;">Every child is a <em>world of possibilities.</em></h1>
+        <p class="devanagari" lang="hi" style="font-size: 1.5rem; color: var(--luminous-gold); margin-top: 1rem;">{schoolData.motto.full}</p>
+      </div>
+    </div>
+  </UniverseHero>
+
+  <!-- 2. Prominent Admissions 2027–28 Spotlight Band -->
+  <section class="section section--midnight admissions-ribbon" aria-labelledby="admissions-2027-heading">
+    <div class="container">
+      <div class="adm-spotlight" data-reveal>
+        <div class="adm-spotlight-left">
+          <span class="eyebrow" style="margin-bottom: 0.75rem;">ADMISSIONS 2027–28 · SECTOR-22, ROHINI</span>
+          <h2 id="admissions-2027-heading" class="display-lg">
+            Your child&apos;s next chapter <em>begins here.</em>
+          </h2>
+          <p class="lead" style="margin-top: 0.9rem;">
+            Applications for Balvatika 1 (Nursery), Balvatika 2 (LKG), Balvatika 3 (UKG) and Class I follow transparent Delhi Directorate of Education (DoE) guidelines — a clear 100-point assessment system with zero child tests or parent interviews.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; gap:0.85rem; margin-top: 1.75rem;">
+            <a href={withBase('/admissions/')} class="btn btn--gold">Explore Admissions 2027–28 ↗</a>
+            <a href={withBase('/downloads/MAGS_Admissions_2027-28_Guidelines.pdf')} class="btn btn--ghost-light" download>
+              Download 2027–28 Guidelines (PDF)
+            </a>
+          </div>
+        </div>
+
+        <div class="adm-spotlight-timeline">
+          <p class="adm-tl-head">Indicative Schedule · Session 2027–28</p>
+          <ol class="adm-tl-list">
+            {admissionsData.importantDates.slice(0, 4).map((item) => (
+              <li>
+                <span class="adm-tl-step">{item.step}</span>
+                <div>
+                  <strong class="adm-tl-date">{item.date}</strong>
+                  <span class="adm-tl-label">{item.activity}</span>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <div class="adm-tl-metrics">
+            <div>
+              <strong>100</strong>
+              <span>Point Criteria</span>
+            </div>
+            <div>
+              <strong>25%</strong>
+              <span>EWS / DG / CWSN</span>
+            </div>
+            <div>
+              <strong>3+ yrs</strong>
+              <span>Balvatika 1 Entry</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Interactive Audience-Specific Experience (Parents vs Young Explorers) -->
+  <AudienceExperience client:idle />
+
+  <!-- 4. Scroll-Driven Photographic Storytelling (GSAP ScrollTrigger) -->
+  <ScrollStorytelling client:idle />
+
+  <!-- 5. Editorial Leadership & Purpose Dialogue -->
+  <section class="section section--ivory" aria-labelledby="purpose-heading">
+    <div class="container">
+      <div class="purpose-layout">
+        <div data-reveal>
+          <span class="eyebrow" style="margin-bottom: 0.85rem;">OUR PURPOSE &amp; HERITAGE</span>
+          <h2 id="purpose-heading" class="display-lg" style="color: var(--ink-dark);">
+            Rooted in wisdom.<br />
+            <em>Alive with wonder.</em>
+          </h2>
+          <p class="lead" style="margin-top: 1.15rem;">
+            {schoolData.motto.explanation}
+          </p>
+          <p style="margin-top: 1rem; color: var(--ink-muted); max-width: 56ch; line-height: 1.75;">
+            Sponsored by the Maharaja Agrasen Technical Education Society (MATES), Delhi — established in 1998 and now nurturing over 10,000 learners from Nursery to PhD — MAGS was recognised as a <strong>School of Excellence by the Indian Talent Olympiad (2024)</strong>.
+          </p>
+
+          <blockquote class="editorial-quote">
+            <p>“{principal.pullquote}”</p>
+            <footer>— {principal.name}, {principal.role}</footer>
+          </blockquote>
+
+          <div style="display:flex; flex-wrap:wrap; gap: 1.5rem; margin-top: 1.75rem;">
+            <a href={withBase('/our-school/')} class="editorial-link" style="color: var(--burgundy);">
+              Read Our School Story ↗
+            </a>
+            <a href={withBase('/leadership/')} class="editorial-link" style="color: var(--burgundy);">
+              Messages from Leadership ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="purpose-editorial-photos" data-reveal>
+          <figure class="purpose-photo-primary">
+            <img src={withBase('/images/teachers-day-07.jpg')} alt="Dedicated educators of Maharaja Agrasen Global School" loading="eager" />
+            <figcaption>Our dedicated faculty — guiding every learner with care</figcaption>
+          </figure>
+          <div class="purpose-patron-note">
+            <img src={withBase(patron.image)} alt={patron.name} width="64" height="64" loading="eager" />
+            <div>
+              <p class="purpose-patron-quote">“{patron.pullquote}”</p>
+              <span>{patron.name} · {patron.shortRole}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Full-Bleed Campus & Facilities Showcase -->
+  <section class="campus-feature" aria-labelledby="campus-heading">
+    <div class="campus-bg-wrap">
+      <img
+        src={withBase('/images/school-building.jpg')}
+        alt="Maharaja Agrasen Global School sunlit campus building in Rohini, Delhi"
+        class="campus-bg-img"
+        data-parallax="16"
+        loading="eager"
+      />
+      <div class="campus-scrim" aria-hidden="true"></div>
+    </div>
+
+    <div class="container campus-foreground">
+      <div class="campus-copy-block" data-reveal>
+        <span class="eyebrow" style="margin-bottom: 0.85rem;">OUR CAMPUS · ROHINI, DELHI</span>
+        <h2 id="campus-heading" class="display-xl">
+          A place <em>to grow.</em>
+        </h2>
+        <p class="lead" style="margin-top: 1rem;">
+          A safe, sunlit campus at 1, Lakhi Ram Park, Opp. Sector-22, Rohini — uniting dedicated laboratories, library, sports and cultural stages under one welcoming roof.
+        </p>
+
+        <ul class="campus-pill-list">
+          {academicsData.facilities.map((f) => (
+            <li>{f.title}</li>
+          ))}
+        </ul>
+
+        <div style="display:flex; flex-wrap:wrap; gap: 0.9rem; margin-top: 2rem;">
+          <a href={withBase('/campus/')} class="btn btn--gold">Explore Campus &amp; Facilities ↗</a>
+          <a href={withBase('/contact/')} class="btn btn--ghost-light">Plan a Campus Visit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Parent Essentials Accordion + Final Invitation -->
+  <section class="section section--ivory-soft" id="parent-guide" aria-labelledby="guide-heading">
+    <div class="container">
+      <div class="guide-layout">
+        <div data-reveal>
+          <span class="eyebrow" style="margin-bottom: 0.85rem;">FOR PARENTS &amp; FAMILIES</span>
+          <h2 id="guide-heading" class="display-lg" style="color: var(--ink-dark);">
+            Big decisions.<br />
+            <em>Thoughtful answers.</em>
+          </h2>
+          <p class="lead" style="margin-top: 1rem;">
+            Explore key information at your own pace, or call our school office Monday to Saturday, 8:00 am – 2:00 pm.
+          </p>
+          <div style="margin-top: 1.75rem; display:flex; flex-wrap:wrap; gap:0.8rem;">
+            <a href={withBase('/resources/')} class="btn btn--burgundy">Notices &amp; Downloads ↗</a>
+            <a href={withBase('/contact/')} class="btn btn--ghost-dark">Contact School Office</a>
+          </div>
+        </div>
+
+        <div class="faq-stack" data-reveal>
+          {schoolData.faqs.map((faq, idx) => (
+            <details class="faq-item" open={idx === 0}>
+              <summary>
+                <span>{faq.question}</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-body">
+                <p>{faq.answer}</p>
+                <a href={withBase(faq.linkHref)} class="editorial-link" style="color: var(--burgundy); margin-top: 0.75rem;">
+                  {faq.linkLabel} ↗
+                </a>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .admissions-ribbon {
+    border-top: 1px solid var(--gold-hairline);
+    border-bottom: 1px solid var(--gold-hairline);
+  }
+
+  .adm-spotlight {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .adm-spotlight {
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 4rem;
+    }
+  }
+
+  .adm-spotlight-timeline {
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    border-radius: var(--radius-lg);
+    background: linear-gradient(155deg, rgba(84, 35, 46, 0.48) 0%, rgba(33, 20, 36, 0.9) 100%);
+    border: 1px solid var(--gold-hairline-strong);
+  }
+
+  .adm-tl-head {
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--luminous-gold);
+    font-weight: 600;
+    padding-bottom: 0.85rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--gold-hairline);
+  }
+
+  .adm-tl-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .adm-tl-list li {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    gap: 0.75rem;
+    align-items: baseline;
+  }
+
+  .adm-tl-step {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: var(--antique-gold);
+    font-weight: 600;
+  }
+
+  .adm-tl-date {
+    display: block;
+    font-size: 0.96rem;
+    color: var(--warm-ivory);
+    font-weight: 600;
+  }
+
+  .adm-tl-label {
+    display: block;
+    font-size: 0.84rem;
+    color: var(--text-light-muted);
+  }
+
+  .adm-tl-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin-top: 1.35rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--gold-hairline);
+  }
+
+  .adm-tl-metrics strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 2.2vw, 2rem);
+    color: var(--luminous-gold);
+    line-height: 1.1;
+  }
+
+  .adm-tl-metrics span {
+    font-size: 0.74rem;
+    color: var(--text-light-subtle);
+  }
+
+  /* Purpose Section */
+  .purpose-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+    align-items: center;
+  }
+
+  @media (min-width: 960px) {
+    .purpose-layout {
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 4.5rem;
+    }
+  }
+
+  .editorial-quote {
+    margin-top: 1.75rem;
+    padding: 1.25rem 0 1.25rem 1.35rem;
+    border-left: 2px solid var(--burgundy);
+  }
+
+  .editorial-quote p {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: clamp(1.25rem, 1.8vw, 1.6rem);
+    line-height: 1.35;
+    color: var(--ink-dark);
+  }
+
+  .editorial-quote footer {
+    margin-top: 0.5rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--burgundy);
+  }
+
+  .purpose-editorial-photos {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .purpose-photo-primary {
+    margin: 0;
+  }
+
+  .purpose-photo-primary img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--warm-ivory-border);
+  }
+
+  .purpose-photo-primary figcaption {
+    margin-top: 0.65rem;
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+  }
+
+  .purpose-patron-note {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.15rem 1.35rem;
+    border-radius: var(--radius-md);
+    background: #ffffff;
+    border: 1px solid var(--warm-ivory-border);
+  }
+
+  .purpose-patron-note img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    border: 2px solid var(--antique-gold);
+    flex-shrink: 0;
+  }
+
+  .purpose-patron-quote {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.35;
+    color: var(--ink-dark);
+    margin-bottom: 0.25rem;
+  }
+
+  .purpose-patron-note span {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--burgundy);
+  }
+
+  /* Campus Feature */
+  .campus-feature {
+    position: relative;
+    min-height: clamp(500px, 72svh, 680px);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--midnight);
+  }
+
+  .campus-bg-wrap {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .campus-bg-img {
+    width: 100%;
+    height: 120%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .campus-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      95deg,
+      rgba(23, 14, 25, 0.92) 0%,
+      rgba(56, 22, 32, 0.78) 48%,
+      rgba(23, 14, 25, 0.42) 100%
+    );
+  }
+
+  .campus-foreground {
+    position: relative;
+    z-index: 2;
+    padding-block: clamp(4rem, 7vw, 6.5rem);
+  }
+
+  .campus-copy-block {
+    max-width: 640px;
+  }
+
+  .campus-pill-list {
+    list-style: none;
+    margin: 1.5rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+  }
+
+  .campus-pill-list li {
+    padding: 0.42rem 0.9rem;
+    border-radius: var(--radius-pill);
+    background: rgba(23, 14, 25, 0.64);
+    border: 1px solid var(--gold-hairline);
+    color: var(--warm-ivory);
+    font-size: 0.8rem;
+    font-weight: 500;
+    backdrop-filter: blur(8px);
+  }
+
+  /* Parent Essentials Guide */
+  .guide-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  @media (min-width: 900px) {
+    .guide-layout {
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 4rem;
+    }
+  }
+
+  .faq-stack {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--warm-ivory-border);
+  }
+
+  .faq-item {
+    border-bottom: 1px solid var(--warm-ivory-border);
+  }
+
+  .faq-item summary {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.35rem 0;
+    font-family: var(--font-display);
+    font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+    font-weight: 500;
+    color: var(--ink-dark);
+    cursor: pointer;
+  }
+
+  .faq-item summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-plus {
+    font-family: var(--font-sans);
+    font-size: 1.35rem;
+    color: var(--burgundy);
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+  }
+
+  .faq-item[open] .faq-plus {
+    transform: rotate(45deg);
+  }
+
+  .faq-body {
+    padding-bottom: 1.4rem;
+    color: var(--ink-muted);
+    font-size: 0.96rem;
+    line-height: 1.72;
+  }
+</style>

@@ -1,0 +1,287 @@
+{
+  "timestamp": "2026-11-30T17:18:50.391Z",
+  "webgl": {
+    "webglReady": true,
+    "fallbackVisible": false,
+    "canvasStats": {
+      "present": true,
+      "width": 1440,
+      "height": 911,
+      "uniqueSampleColors": 281,
+      "hasGoldGlow": true,
+      "goldPixels": 75
+    }
+  },
+  "viewports": [
+    {
+      "viewport": "320x640",
+      "overflowX": 0,
+      "h1RightClip": -18,
+      "headerOverlap": false,
+      "webglReady": true,
+      "fallbackVisible": false,
+      "uniqueColors": 353,
+      "goldPixels": 108,
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "viewport": "390x844",
+      "overflowX": 0,
+      "h1RightClip": -18,
+      "headerOverlap": false,
+      "webglReady": true,
+      "fallbackVisible": false,
+      "uniqueColors": 348,
+      "goldPixels": 109,
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "viewport": "768x1024",
+      "overflowX": 0,
+      "h1RightClip": -27,
+      "headerOverlap": false,
+      "webglReady": true,
+      "fallbackVisible": false,
+      "uniqueColors": 291,
+      "goldPixels": 72,
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "viewport": "1024x768",
+      "overflowX": 0,
+      "h1RightClip": -488,
+      "headerOverlap": false,
+      "webglReady": true,
+      "fallbackVisible": false,
+      "uniqueColors": 323,
+      "goldPixels": 86,
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "viewport": "1440x900",
+      "overflowX": 0,
+      "h1RightClip": -850,
+      "headerOverlap": false,
+      "webglReady": true,
+      "fallbackVisible": false,
+      "uniqueColors": 281,
+      "goldPixels": 75,
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "viewport": "1920x1080",
+      "overflowX": 0,
+      "h1RightClip": -1088,
+      "headerOverlap": false,
+      "webglReady": true,
+      "fallbackVisible": false,
+      "uniqueColors": 272,
+      "goldPixels": 60,
+      "runtimeErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "title": "Maharaja Agrasen Global School — Midnight Burgundy: The World of MAGS",
+      "h1": "Every child is a world of possibilities.",
+      "overflowX": 0,
+      "imageCount": 15,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/our-school/",
+      "title": "Our School & Heritage | Maharaja Agrasen Global School",
+      "h1": "Our school & living heritage.",
+      "overflowX": 0,
+      "imageCount": 3,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/leadership/",
+      "title": "Leadership Messages | Maharaja Agrasen Global School",
+      "h1": "Voices of leadership.",
+      "overflowX": 0,
+      "imageCount": 5,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/academics/",
+      "title": "Academics, Scholarships & Counselling | Maharaja Agrasen Global School",
+      "h1": "Beyond the textbook.",
+      "overflowX": 0,
+      "imageCount": 7,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/campus/",
+      "title": "Campus & Facilities | Maharaja Agrasen Global School",
+      "h1": "Campus & facilities.",
+      "overflowX": 0,
+      "imageCount": 13,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/admissions/",
+      "title": "Admissions 2027–28 — Criteria, 100-Point System & Important Dates | Maharaja Agrasen Global School",
+      "h1": "Admissions 2027–28.",
+      "overflowX": 0,
+      "imageCount": 2,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/galleries/",
+      "title": "School Galleries | Maharaja Agrasen Global School",
+      "h1": "Moments that make us.",
+      "overflowX": 0,
+      "imageCount": 46,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/resources/",
+      "title": "Notices & Downloads | Maharaja Agrasen Global School",
+      "h1": "Notices & downloads.",
+      "overflowX": 0,
+      "imageCount": 2,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/contact/",
+      "title": "Visit & Contact Us | Maharaja Agrasen Global School",
+      "h1": "Visit our campus.",
+      "overflowX": 0,
+      "imageCount": 3,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    },
+    {
+      "route": "/search/",
+      "title": "Search Maharaja Agrasen Global School | Maharaja Agrasen Global School",
+      "h1": "Find anything at MAGS.",
+      "overflowX": 0,
+      "imageCount": 2,
+      "brokenImgs": [],
+      "runtimeErrors": [],
+      "failedRequests": []
+    }
+  ],
+  "interactions": {
+    "destinations3D": [
+      {
+        "destId": "discover",
+        "active": "discover",
+        "portalTitle": "Discover"
+      },
+      {
+        "destId": "create",
+        "active": "create",
+        "portalTitle": "Create"
+      },
+      {
+        "destId": "belong",
+        "active": "belong",
+        "portalTitle": "Belong"
+      },
+      {
+        "destId": "learn",
+        "active": "learn",
+        "portalTitle": "Learn"
+      }
+    ],
+    "canvasDragOk": true,
+    "audienceSwitch": {
+      "switchedToChild": true,
+      "heading": "Build, click, imagine and discover!"
+    },
+    "navigationOverlay": {
+      "overlayVisible": true,
+      "overlayClosed": true
+    },
+    "pagefindSearch": {
+      "query": "Balvatika",
+      "resultCount": 5
+    },
+    "admissionsCalculator": {
+      "initialPts": "50",
+      "maxPts": "100"
+    },
+    "galleryLightbox": {
+      "lbOpen": true
+    }
+  },
+  "downloads": [
+    {
+      "file": "/downloads/Admission_Brochure_2026-27.pdf",
+      "status": 200,
+      "bytes": 2999954,
+      "validPdf": true
+    },
+    {
+      "file": "/downloads/Fee_Structure_2026-27.pdf",
+      "status": 200,
+      "bytes": 2121393,
+      "validPdf": true
+    },
+    {
+      "file": "/downloads/MAGS_Admissions_2027-28_Guidelines.pdf",
+      "status": 200,
+      "bytes": 469476,
+      "validPdf": true
+    },
+    {
+      "file": "/downloads/MAGS_Class_XI_Registration_Notice.pdf",
+      "status": 200,
+      "bytes": 1446638,
+      "validPdf": true
+    },
+    {
+      "file": "/downloads/MAGS_Gurpurab_Holiday_Notice.pdf",
+      "status": 200,
+      "bytes": 1432751,
+      "validPdf": true
+    },
+    {
+      "file": "/downloads/MAGS_Periodic_Test_II_Notice.pdf",
+      "status": 200,
+      "bytes": 1836380,
+      "validPdf": true
+    },
+    {
+      "file": "/downloads/MAGS_Winter_Uniform_Notice.pdf",
+      "status": 200,
+      "bytes": 1479135,
+      "validPdf": true
+    }
+  ],
+  "reducedMotion": {
+    "webglReady": true,
+    "runtimeErrors": []
+  },
+  "summary": {
+    "passed": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GalleryShowcase from '../components/GalleryShowcase';
+import { withBase } from '../lib/url';
+---
+
+<BaseLayout
+  title="School Galleries"
+  description="Browse 44 authentic photographs from Maharaja Agrasen Global School across six albums: Computer Laboratory, Annual Function, Teachers' Day, New Academic Session, Ram Navami Hawan and School Inauguration."
+>
+  <header class="inner-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href={withBase('/')}>Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">School Galleries</span>
+      </nav>
+      <div class="inner-hero-grid">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.85rem;">LIFE AT MAGS · 6 ALBUMS · 44 PHOTOGRAPHS</span>
+          <h1 class="display-xl">Moments that <em>make us.</em></h1>
+        </div>
+        <p class="lead">
+          Authentic glimpses of learning, creativity, celebration and community at Maharaja Agrasen Global School. Select any photograph to open the full-screen viewer.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <section class="section section--ivory">
+    <div class="container">
+      <GalleryShowcase client:load />
+    </div>
+  </section>
+</BaseLayout>

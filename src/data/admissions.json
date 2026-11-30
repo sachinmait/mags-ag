@@ -1,0 +1,72 @@
+{
+  "session": "2027–28",
+  "headline": "Admissions 2027–28",
+  "subtitle": "Transparent, fair and welcoming entry-level admissions guided by the Directorate of Education, Government of NCT of Delhi.",
+  "intro": "Maharaja Agrasen Global School invites applications for admission to the academic session 2027–28 from the pre-primary years onwards. Parents are requested to carefully review the age requirements, 100-point admission criteria, important dates and documentation requirements.",
+  "ageNote": "Calculated as on 31 March of the admission year. Admission to higher classes is subject to seat availability and applicable Directorate of Education (DoE) guidelines.",
+  "ageCriteria": [
+    { "id": "balvatika-1", "className": "Balvatika 1 (Pre-School / Nursery)", "age": "3+ years and above", "stage": "Entry Level", "highlight": "Play-led discovery, language joy and foundational wonder." },
+    { "id": "balvatika-2", "className": "Balvatika 2 (LKG)", "age": "4+ up to 5 years", "stage": "Early Years", "highlight": "Sensory inquiry, early numeracy, storytelling and social warmth." },
+    { "id": "balvatika-3", "className": "Balvatika 3 (UKG)", "age": "5+ up to 6 years", "stage": "Early Years", "highlight": "Confidence in reading, creative expression and readiness for Class I." },
+    { "id": "class-1", "className": "Class I", "age": "6+ up to 7 years", "stage": "Primary Foundation", "highlight": "Conceptual clarity across CBSE foundational subjects and co-curricular life." }
+  ],
+  "pointSystem": {
+    "maxPoints": 100,
+    "description": "Admission to the entry-level class is based on a transparent 100-point assessment system, as prescribed in the school's admission criteria.",
+    "distanceBands": [
+      { "id": "0-1km", "label": "0 – 1 km from School", "points": 50, "detail": "Immediate neighbourhood radius around Sector-22, Rohini." },
+      { "id": "1-3km", "label": "More than 1 km up to 3 km", "points": 40, "detail": "Surrounding Rohini sectors and adjoining residential colonies." },
+      { "id": "beyond-3km", "label": "Beyond 3 km", "points": 30, "detail": "Families applying from wider North-West Delhi neighbourhoods." }
+    ],
+    "additionalCriteria": [
+      { "id": "sibling", "label": "Sibling currently studying at MAGS", "points": 30, "detail": "Awarded when an elder sibling is currently enrolled in Maharaja Agrasen Global School." },
+      { "id": "staff", "label": "Children of School Staff", "points": 20, "detail": "Awarded to wards of Maharaja Agrasen Global School staff members." }
+    ],
+    "tieBreaking": "In case of a tie in the points obtained by applicants, the draw of lots procedure shall be followed in accordance with the applicable admission guidelines."
+  },
+  "reservation": {
+    "ewsPercent": "25%",
+    "ewsDetail": "25% of entry-level seats are reserved for eligible candidates belonging to the Economically Weaker Section (EWS), Disadvantaged Group (DG) and Children with Special Needs (CWSN) categories, as applicable under prevailing Delhi Government guidelines.",
+    "generalDetail": "The remaining seats are allocated under the General Category and other permitted categories in accordance with applicable admission rules."
+  },
+  "prohibitedPractices": [
+    "No parent interviews or interaction-based selection.",
+    "No written tests or interviews of children at entry level.",
+    "No assessment based on parents' educational qualifications, income or occupation.",
+    "No gender-based or birth-domicile-based discrimination.",
+    "Strict adherence to all guidelines prescribed by the Directorate of Education, Government of NCT of Delhi."
+  ],
+  "importantDates": [
+    { "step": "01", "activity": "Commencement of Registration", "date": "1 December 2026", "status": "Opening" },
+    { "step": "02", "activity": "Last Date for Submission of Applications", "date": "28 December 2026", "status": "Deadline" },
+    { "step": "03", "activity": "Display of First Admission List", "date": "20 January 2027", "status": "First List" },
+    { "step": "04", "activity": "Display of Second Admission List", "date": "5 February 2027", "status": "Second List" },
+    { "step": "05", "activity": "Closure of Admission Process", "date": "12 March 2027", "status": "Closure" }
+  ],
+  "datesDisclaimer": "Indicative schedule for entry-level classes (2027–28). Parents are advised to refer to official school notifications and https://mags.school for confirmed dates and updates.",
+  "documentsRequired": [
+    { "title": "Birth Certificate", "detail": "Official Birth Certificate of the child issued by the Municipal Corporation / competent authority." },
+    { "title": "Proof of Residential Address", "detail": "Valid residential address proof for distance verification." },
+    { "title": "Aadhaar Card", "detail": "Aadhaar Card of the child and parents, wherever applicable." },
+    { "title": "Passport-Size Photographs", "detail": "Recent passport-size photographs of the child and both parents." },
+    { "title": "Transfer Certificate (TC)", "detail": "Original Transfer Certificate, wherever applicable for admission to higher classes." },
+    { "title": "Previous Academic Record", "detail": "Previous class marksheet / report card for admission to higher classes." }
+  ],
+  "documentsNote": "Original documents may be required for verification at the time of admission.",
+  "applicationSteps": [
+    { "num": "01", "title": "Review Guidelines", "text": "Review the 2027–28 age criteria, 100-point framework and schedule published on the school website." },
+    { "num": "02", "title": "Access Registration", "text": "Visit the school office or official portal during the registration window (1–28 December 2026) and complete the application accurately." },
+    { "num": "03", "title": "Submit Documents", "text": "Submit the required supporting documents alongside the registration application as instructed." },
+    { "num": "04", "title": "Registration Fee & Receipt", "text": "Pay the prescribed nominal registration fee wherever applicable and retain your acknowledgement receipt." },
+    { "num": "05", "title": "Track Admission Lists", "text": "Follow official school notices for the First List (20 January 2027), Second List (5 February 2027) and draw-of-lots updates if applicable." },
+    { "num": "06", "title": "Verification & Enrolment", "text": "Complete original document verification and fee formalities at the school office before closure on 12 March 2027." }
+  ],
+  "importantNotes": [
+    "Please ensure that all information provided in the application is accurate and complete.",
+    "Submission of an application does not guarantee admission.",
+    "Admission is subject to eligibility, availability of seats and the applicable admission rules.",
+    "Parents are warmly invited to visit the campus during office hours (Monday to Saturday, 8:00 am – 2:00 pm) to meet the school team."
+  ],
+  "transport": "The school provides safe, well-maintained transport covering neighbouring sectors and residential colonies around Rohini. Current route maps and transport fee details are available from the school office.",
+  "fees": "Maharaja Agrasen Global School follows a transparent and reasonable fee structure. The published fee schedule is available under Notices & Downloads and directly from the school office on request."
+}
