@@ -30,8 +30,8 @@ jobs:
 
       - name: Build static site and Pagefind index for GitHub Pages
         env:
-          SITE_URL: https://sachinmait.github.io
-          SITE_BASE: /mags-ag
+          SITE_URL: https://mags.org.in
+          SITE_BASE: /
           ASTRO_TELEMETRY_DISABLED: '1'
         run: npm run build
 
@@ -41,5 +41,6 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: gh-pages
+          cname: mags.org.in
           enable_jekyll: false
           force_orphan: true

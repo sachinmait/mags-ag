@@ -49,6 +49,10 @@ Whenever you run `npm run build`, Pagefind automatically re-indexes all updated 
 
 ## 3. Static Production Deployment
 
+The GitHub Actions workflow deploys `main` to the `gh-pages` branch for the custom domain `https://mags.org.in/`. It builds with `SITE_URL=https://mags.org.in` and `SITE_BASE=/`, and writes the domain's `CNAME` on each deployment. If the domain changes, update both the workflow and the repository's Pages settings.
+
+For a GitHub Pages project URL instead of the custom domain, build with `SITE_URL=https://sachinmait.github.io` and `SITE_BASE=/mags-ag`; assets and links must use the same base as the deployed URL.
+
 Upload the contents of `dist/` (or extract the provided `mags-website-dist.zip`) directly to any static hosting provider:
 
 - **Cloudflare Pages / Netlify / Vercel (Static):** Point publish directory to `dist` (or upload `dist/` directly via drag-and-drop).
