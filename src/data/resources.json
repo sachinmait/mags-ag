@@ -1,5 +1,5 @@
 {
-  "intro": "Download official 2027–28 admission guidelines alongside archived school circulars and notices. For the latest session announcements, please also confirm with the school office.",
+  "intro": "Download the official 2027–28 admission guidelines and application form alongside archived school circulars and notices. For the latest session announcements, please also confirm with the school office.",
   "documents": [
     {
       "id": "admissions-2027-28-guidelines",
@@ -10,6 +10,16 @@
       "summary": "Complete entry-level age criteria (Balvatika 1–3 & Class I), 100-point assessment breakdown, 25% EWS/DG/CWSN reservation, DoE guidelines, indicative dates (1 Dec 2026 – 12 Mar 2027) and required documents.",
       "file": "/downloads/MAGS_Admissions_2027-28_Guidelines.pdf",
       "badge": "Current · Authoritative"
+    },
+    {
+      "id": "admission-form-2027-28",
+      "title": "Admission Form (2027–28)",
+      "category": "Admissions 2027–28",
+      "session": "2027–28",
+      "featured": false,
+      "summary": "Official admission application form for the 2027–28 academic session.",
+      "file": "/downloads/Admission Form 27-28.pdf",
+      "badge": "Application Form"
     },
     {
       "id": "admission-brochure-2026-27",
