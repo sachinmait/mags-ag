@@ -124,7 +124,7 @@ const LOCAL_FALLBACK_DOCS: { url: string; title: string; body: string }[] = [
   {
     url: '/our-school/',
     title: 'Our School, Heritage & Philosophy',
-    body: `${schoolData.motto.full} ${schoolData.heritage.paragraphs.join(' ')} ${schoolData.society.paragraphs.join(' ')} ${schoolData.mission.paragraphs.join(' ')}`,
+    body: `${schoolData.motto.full} ${schoolData.heritage.paragraphs.join(' ')} ${schoolData.society.paragraphs.join(' ')} ${schoolData.society.institutions.map((institution) => `${institution.title} ${institution.shortName} ${institution.detail}`).join(' ')} ${schoolData.mission.paragraphs.join(' ')}`,
   },
   {
     url: '/leadership/',
