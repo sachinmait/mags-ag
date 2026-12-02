@@ -5,8 +5,8 @@ import { withBase } from '../lib/url';
 ---
 
 <BaseLayout
-  title="Our School & Heritage"
-  description="Discover the legacy of Maharaja Agrasen, the Maharaja Agrasen Technical Education Society (MATES), and the mission and motto of Maharaja Agrasen Global School."
+  title="Our School & Living Heritage | MATES Legacy"
+  description="Discover Maharaja Agrasen Global School's living heritage and MATES' Nursery-to-PhD education ecosystem across Delhi and Himachal Pradesh."
 >
   <header class="inner-hero">
     <div class="container">
@@ -78,48 +78,64 @@ import { withBase } from '../lib/url';
     </div>
   </section>
 
-  <!-- MATES Institutional History Timeline -->
+  <!-- MATES Nursery-to-PhD Institutional Ecosystem -->
   <section class="section section--ivory-soft" aria-labelledby="history-heading">
     <div class="container">
       <div style="max-width: 740px; margin-bottom: 3rem;" data-reveal>
-        <span class="eyebrow" style="margin-bottom: 0.85rem;">SPONSORING SOCIETY · EST. 1998</span>
+        <span class="eyebrow" style="margin-bottom: 0.85rem;">THE MATES LEGACY · EST. 1998</span>
         <h2 id="history-heading" class="display-lg" style="color: var(--ink-dark); margin-bottom: 1rem;">
-          From Nursery to PhD:<br /><em>27 years of institution building.</em>
+          From Nursery to PhD:<br /><em>a living education ecosystem.</em>
         </h2>
-        <p class="lead">
-          {schoolData.society.paragraphs[0]} {schoolData.society.paragraphs[1]}
-        </p>
+        {schoolData.society.paragraphs.map((paragraph) => (
+          <p class="mates-intro">{paragraph}</p>
+        ))}
+        <p class="mates-philosophy">“{schoolData.society.philosophy}”</p>
+        <div class="mates-impact" aria-label="MATES community">
+          <div>
+            <strong>{schoolData.society.groupStudents}</strong>
+            <span>students on the MATES Rohini campus</span>
+          </div>
+          <div>
+            <strong>{schoolData.society.groupAlumni}</strong>
+            <span>in the MATES alumni network</span>
+          </div>
+        </div>
       </div>
 
       <div class="mates-grid">
         <ol class="mates-timeline" data-reveal>
-          {schoolData.society.timeline.map((item) => (
+          {schoolData.society.institutions.map((item) => (
             <li>
               <span class="mates-year">{item.year}</span>
               <div class="mates-detail">
+                <span class="mates-institution-label">{item.shortName}</span>
                 <h3 class="display-sm" style="color: var(--ink-dark);">{item.title}</h3>
                 <p style="font-size: 0.94rem; color: var(--ink-muted); margin-top: 0.35rem; line-height: 1.65;">
                   {item.detail}
                 </p>
+                <a class="mates-official-link" href={item.url} target="_blank" rel="noopener noreferrer">
+                  Visit official website ↗
+                </a>
               </div>
             </li>
           ))}
         </ol>
 
         <aside class="mates-summary" data-reveal>
-          <span class="eyebrow" style="margin-bottom: 0.75rem;">INSTITUTIONAL RECOGNITION</span>
+          <span class="eyebrow" style="margin-bottom: 0.75rem;">A SOCIETY-LED EDUCATION LEGACY</span>
           <h3 class="display-md" style="color: var(--warm-ivory); margin-bottom: 1rem;">
-            School of Excellence <em>(2024)</em>
+            A connected journey <em>from first steps to PhD.</em>
           </h3>
           <p style="font-size: 0.96rem; color: var(--text-light-muted); line-height: 1.72; margin-bottom: 1.25rem;">
-            {schoolData.society.paragraphs[3]}
+            <strong>Founder &amp; Chief Advisor:</strong> {schoolData.society.founder}
           </p>
           <p style="font-size: 0.96rem; color: var(--text-light-muted); line-height: 1.72; margin-bottom: 1.75rem;">
-            {schoolData.society.paragraphs[5]}
+            Under the leadership of Chairman {schoolData.society.chairman}, MATES brings together institutions serving learners at every stage.
           </p>
           <div style="display:flex; flex-wrap:wrap; gap: 0.75rem;">
+            <a href="https://mates.org.in/" target="_blank" rel="noopener noreferrer" class="btn btn--gold">Explore MATES ↗</a>
             <a href={withBase('/leadership/')} class="btn btn--gold">Meet Our Leadership ↗</a>
-            <a href={withBase('/admissions/')} class="btn btn--ghost-light">Admissions 2027–28</a>
+            <a href={withBase('/admissions/')} class="btn btn--ghost-light">MAGS Admissions 2027–28</a>
           </div>
         </aside>
       </div>
@@ -128,6 +144,65 @@ import { withBase } from '../lib/url';
 </BaseLayout>
 
 <style>
+  .mates-intro {
+    margin-top: 0.85rem;
+    color: var(--ink-muted);
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  .mates-philosophy {
+    margin-top: 1.5rem;
+    padding-left: 1rem;
+    border-left: 3px solid var(--antique-gold);
+    color: var(--burgundy);
+    font-family: var(--font-display);
+    font-size: clamp(1.45rem, 3vw, 2rem);
+    font-style: italic;
+    line-height: 1.3;
+  }
+  .mates-impact {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+  .mates-impact > div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 1rem 1.2rem;
+    border: 1px solid var(--warm-ivory-border);
+    border-radius: var(--radius-md);
+    background: #fff;
+  }
+  .mates-impact strong {
+    color: var(--burgundy);
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    line-height: 1.2;
+  }
+  .mates-impact span,
+  .mates-institution-label {
+    color: var(--ink-muted);
+    font-size: 0.8rem;
+  }
+  .mates-institution-label {
+    display: inline-block;
+    margin-bottom: 0.25rem;
+    color: var(--burgundy);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .mates-official-link {
+    display: inline-block;
+    margin-top: 0.55rem;
+    color: var(--burgundy);
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+  .mates-official-link:hover {
+    text-decoration: underline;
+  }
   .mates-grid {
     display: grid;
     grid-template-columns: 1fr;
@@ -152,6 +227,9 @@ import { withBase } from '../lib/url';
     display: grid;
     grid-template-columns: 1fr;
     gap: 0.35rem;
+  }
+  .mates-detail {
+    min-width: 0;
   }
   @media (min-width: 600px) {
     .mates-timeline li {
@@ -183,7 +261,5 @@ import { withBase } from '../lib/url';
     background: linear-gradient(155deg, var(--midnight) 0%, var(--burgundy-deep) 100%);
     border: 1px solid var(--gold-hairline-strong);
     color: var(--warm-ivory);
-    position: sticky;
-    top: calc(var(--header-h) + 28px);
   }
 </style>

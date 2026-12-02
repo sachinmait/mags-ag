@@ -123,6 +123,27 @@ const canonicalUrl = Astro.site ? new URL(currentPath, Astro.site) : undefined;
           </div>
         </div>
 
+        <section class="footer-mates" aria-labelledby="footer-mates-heading">
+          <div>
+            <h2 id="footer-mates-heading" class="footer-heading">A proud constituent of MATES</h2>
+            <p>Maharaja Agrasen Technical Education Society · <a href="https://mates.org.in/" target="_blank" rel="noopener noreferrer">Visit mates.org.in ↗</a></p>
+          </div>
+          <div>
+            <h3 class="footer-heading">Explore our sister institutions · Nursery to PhD</h3>
+            <nav aria-label="MATES institutions">
+              <ul class="footer-mates-links">
+                {schoolData.society.institutions.filter((institution) => institution.shortName !== 'MATES · Parent Trust').map((institution) => (
+                  <li>
+                    <a href={institution.url} target="_blank" rel="noopener noreferrer">
+                      {institution.title} ({institution.shortName})
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </div>
+        </section>
+
         <div class="footer-bottom">
           <span>© {new Date().getFullYear()} Maharaja Agrasen Global School, Rohini, Delhi. All rights reserved.</span>
           <span>Developed By: Prof. (Dr.) Sachin Gupta, MAIT </span>
