@@ -9,10 +9,12 @@
     "build": "ASTRO_TELEMETRY_DISABLED=1 astro build && pagefind --site dist",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
     "check": "ASTRO_TELEMETRY_DISABLED=1 astro check",
-    "test:e2e": "node scripts/verify-site.mjs"
+    "test:e2e": "node scripts/verify-site.mjs",
+    "test:seo": "node scripts/verify-seo.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^4.2.4",
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource/cormorant-garamond": "^5.2.5",
     "@fontsource/noto-serif-devanagari": "^5.2.5",
     "@fontsource/plus-jakarta-sans": "^5.2.5",

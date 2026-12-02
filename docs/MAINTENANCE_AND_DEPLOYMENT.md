@@ -26,6 +26,9 @@ node scripts/generate-admissions-pdf.mjs
 
 # Run full Playwright automated browser, WebGL, responsive & link verification suite
 npm run test:e2e
+
+# Check sitemap, robots.txt and canonical URLs in the built site
+npm run test:seo
 ```
 
 ---
@@ -52,6 +55,8 @@ Whenever you run `npm run build`, Pagefind automatically re-indexes all updated 
 The GitHub Actions workflow deploys `main` to the `gh-pages` branch for the custom domain `https://mags.org.in/`. It builds with `SITE_URL=https://mags.org.in` and `SITE_BASE=/`, and writes the domain's `CNAME` on each deployment. If the domain changes, update both the workflow and the repository's Pages settings.
 
 For a GitHub Pages project URL instead of the custom domain, build with `SITE_URL=https://sachinmait.github.io` and `SITE_BASE=/mags-ag`; assets and links must use the same base as the deployed URL.
+
+Astro generates `sitemap-index.xml`, its sitemap files and `robots.txt` during the build. They use `SITE_URL` and `SITE_BASE`, as do canonical page URLs; the internal search page is excluded from the sitemap and marked `noindex`. Submit `https://mags.org.in/sitemap-index.xml` in Google Search Console after deployment. Crawlers only look for `robots.txt` at the host root, so a project hosted under a subpath also needs a host-root `robots.txt` pointing to its sitemap.
 
 Upload the contents of `dist/` (or extract the provided `mags-website-dist.zip`) directly to any static hosting provider:
 
