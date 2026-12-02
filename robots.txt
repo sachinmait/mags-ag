@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mags.org.in/sitemap-index.xml

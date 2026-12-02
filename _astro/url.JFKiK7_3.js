@@ -1,0 +1,1 @@
+function t(r){if(!r||/^(https?:|mailto:|tel:|#|data:)/i.test(r))return r;const e="/".replace(/\/$/,"");return e?r==="/"?`${e}/`:r.startsWith(`${e}/`)||r===e?r:`${e}${r.startsWith("/")?r:`/${r}`}`:r}export{t as w};
