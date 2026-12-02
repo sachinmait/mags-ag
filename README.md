@@ -1,6 +1,6 @@
-# Maharaja Agrasen Global School — *Midnight Burgundy: The World of MAGS*
+# Maharaja Agrasen Global School — *The World of MAGS*
 
-Production-ready, 100% static website for **Maharaja Agrasen Global School (MAGS)**, 1, Lakhi Ram Park, Opp. Sector-22, Rohini, Delhi – 110086.
+Production-ready,  website for **Maharaja Agrasen Global School (MAGS)**, 1, Lakhi Ram Park, Opp. Sector-22, Rohini, Delhi – 110086.
 
 > **Hero Headline:** Every child is a world of possibilities.  
 > **School Motto:** आत्म दीपो भवः — Be your own light.
