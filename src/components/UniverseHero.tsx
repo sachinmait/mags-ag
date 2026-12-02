@@ -779,7 +779,6 @@ export default function UniverseHero() {
       {/* Editorial Hero Typography + Photographic Discovery Portal */}
       <div className="universe-content">
         <div className="universe-copy">
-          <span className="eyebrow">{schoolData.hero.eyebrow}</span>
           <h1 className="universe-headline">
             Every child is a <em>world of possibilities.</em>
           </h1>
