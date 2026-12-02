@@ -21,7 +21,6 @@ const patron = leadershipData.leaders.find((l) => l.id === 'patron')!;
   <UniverseHero client:only="react">
     <div slot="fallback" class="universe-hero" style="min-height: 100svh; display:flex; align-items:center; justify-content:center;">
       <div class="container" style="padding-block: 6rem;">
-        <span class="eyebrow" style="margin-bottom: 1rem;">{schoolData.hero.eyebrow}</span>
         <h1 class="display-xl" style="max-width: 14ch;">Every child is a <em>world of possibilities.</em></h1>
         <p class="devanagari" lang="hi" style="font-size: 1.5rem; color: var(--luminous-gold); margin-top: 1rem;">{schoolData.motto.full}</p>
       </div>
